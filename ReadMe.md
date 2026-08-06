@@ -17,11 +17,3 @@ The projects in this repository are primarily built using core web technologies 
 * **HTML5** for semantic structure
 * **CSS3** for styling, animations, and responsive layouts
 * **JavaScript (Vanilla)** for interactive UI elements
-
-## 💻 Running Locally
-
-Want to check out the code on your own machine? 
-
-1. Clone this repository:
-   ```bash
-   git clone [https://github.com/YOUR-USERNAME/Static.git](https://github.com/YOUR-USERNAME/Static.git)
