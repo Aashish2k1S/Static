@@ -13,14 +13,14 @@ const Footer = () => {
                         href="#"
                         className="underline underline-offset-4 decoration-gray-400 hover:text-white hover:decoration-white transition-colors"
                     >
-                        Ritovex
+                        Artis
                     </a>{' '}
                     Powered by{' '}
                     <a
                         href="#"
                         className="underline underline-offset-4 decoration-gray-400 hover:text-white hover:decoration-white transition-colors"
                     >
-                        Webflow
+                        Artis
                     </a>
                 </div>
 
