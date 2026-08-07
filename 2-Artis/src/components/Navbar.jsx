@@ -18,7 +18,7 @@ const Navbar = () => {
             <nav className="flex items-center justify-between h-16 max-w-7xl mx-auto text-sm font-medium">
                 {/* Logo Section */}
                 <div className="flex items-center font-bold text-base tracking-wider">
-                    <span>COMPANY</span>
+                    <span>ARTIS</span>
                 </div>
 
                 {/* Desktop Navigation Links */}
