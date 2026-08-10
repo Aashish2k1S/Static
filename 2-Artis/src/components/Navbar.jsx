@@ -14,10 +14,10 @@ const Navbar = () => {
     ];
 
     return (
-        <header className="fixed top-0 left-0 w-full z-50 bg-white/90 backdrop-blur-md border-b border-gray-300 border-dashed py-2 px-4 lg:px-8">
+        <header className="fixed top-0 left-0 w-full z-1 bg-white/90 backdrop-blur-md border-b border-gray-300 border-dashed py-2 px-4 lg:px-8">
             <nav className="flex items-center justify-between h-16 max-w-7xl mx-auto text-sm font-medium">
                 {/* Logo Section */}
-                <div className="flex items-center font-bold text-base tracking-wider">
+                <div id="logo" className="flex items-center font-bold text-base tracking-wider">
                     <span>ARTIS</span>
                 </div>
 
@@ -36,7 +36,7 @@ const Navbar = () => {
                                 onMouseEnter={() => setActiveDropdown(index)}
                                 onMouseLeave={() => setActiveDropdown(null)}
                             >
-                                <div className="flex items-center gap-1 hover:text-gray-900 transition-colors">
+                                <div id="navMenu" className="flex items-center gap-1 hover:text-gray-900 transition-colors">
                                     <span className="relative py-1">
                                         {menuItem.name}
                                         {!hasItems && (
@@ -103,10 +103,10 @@ const Navbar = () => {
 
                 {/* Contact Button (Desktop) */}
                 <div className="hidden lg:flex items-center">
-                    <div className="flex flex-row items-center gap-2 p-3 bg-gray-100 rounded-xl border border-gray-200/60 cursor-pointer">
+                    <button id="navBtn" className="flex flex-row items-center gap-2 p-3 bg-gray-100 rounded-xl border border-gray-200/60 cursor-pointer">
                         <PhoneCall size={20} className="text-gray-800" />
                         <span className="text-gray-800">Contact Us</span>
-                    </div>
+                    </button>
                 </div>
 
                 {/* Mobile Hamburger Toggle Button */}

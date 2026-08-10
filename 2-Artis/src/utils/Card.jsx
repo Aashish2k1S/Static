@@ -1,6 +1,6 @@
 const Card = ({ icon, title, description }) => {
     return (
-        <div className="flex items-start gap-4 p-4 bg-white rounded-2xl border border-gray-100 shadow-xs hover:shadow-md transition-shadow cursor-default">
+        <div id='card' className="flex items-start gap-4 p-4 bg-white rounded-2xl border border-gray-100 shadow-xs hover:shadow-md transition-shadow cursor-default">
             <div className="p-2.5 bg-gray-50 rounded-xl border border-gray-100 shrink-0">
                 {icon}
             </div>

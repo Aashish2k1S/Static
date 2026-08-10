@@ -1,6 +1,7 @@
 import { BriefcaseBusiness, Folder, Trophy, UsersRound, PhoneCall, Info } from "lucide-react";
 import Card from "../utils/Card";
 
+
 const About = () => {
     const aboutCard = [
         {
@@ -24,6 +25,7 @@ const About = () => {
             description: "We have happy Clients worldwide",
         },
     ];
+
 
     return (
         <section className="about max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
