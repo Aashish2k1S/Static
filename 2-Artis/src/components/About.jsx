@@ -55,7 +55,7 @@ const About = () => {
 
                 {/* Right Section: Cards Grid */}
                 <div className="flex flex-col gap-8">
-                    <div className="bg-gray-50/90 p-6 sm:p-8 rounded-3xl border border-gray-100 grid grid-cols-1 sm:grid-cols-2 gap-6 shadow-sm">
+                    <div id='allCard' className="bg-gray-50/90 p-6 sm:p-8 rounded-3xl border border-gray-100 grid grid-cols-1 sm:grid-cols-2 gap-6 shadow-sm">
                         {aboutCard.map((card, index) => (
                             <Card
                                 key={index}

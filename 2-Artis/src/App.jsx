@@ -53,18 +53,17 @@ const App = () => {
       { scale: '1', opacity: 1, duration: 1, ease: 'expo.out' },
       "<"
     ).fromTo(
-      '#card',
-      { x: 100 }, 
+      '#allCard',
+      { xPercent: 100 }, 
       {
-        x: 0,
-        scrollTrigger: //'#card',
+        xPercent: 0,
+        scrollTrigger: //'#allCard',
         {
-          trigger: '#card',
+          trigger: '#allCard',
           start: 'top 30%',
           end: 'bottom 50%',
-          scrub: true,
+          scrub: 1,
           markers: true,
-          pin: true,
         }
       }
     );

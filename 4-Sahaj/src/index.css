@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+    /* Fonts */
+    --font-manrope: "Manrope", sans-serif;
+    --font-dm-sans: "DM Sans", sans-serif;
+
+    /* Brand */
+    --color-sahaj-navy: #092c63;
+    --color-sahaj-blue: #0b56b5;
+    --color-sahaj-orange: #f47b35;
+
+    /* Backgrounds */
+    --color-sahaj-sky: #e9f3ff;
+    --color-sahaj-surface: #f7f9fc;
+
+    /* Text */
+    --color-sahaj-ink: #10213b;
+    --color-sahaj-muted: #61718b;
+
+    /* Dark Section */
+    --color-sahaj-dark-muted: #b9cbe2;
+    --color-sahaj-dark-accent: #8fc1ff;
+
+    /* UI */
+    --color-sahaj-border: #e0e7f0;
+    --color-sahaj-light-blue: #eef6ff;
+    --color-sahaj-light-orange: #fff0e7;
+
+    /* Breakpoints */
+    --breakpoint-nav: 900px;
+}
